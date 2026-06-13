@@ -1,0 +1,14 @@
+package com.LambdaExpersion;
+
+public class Main {
+
+	public static void main(String[] args) {
+		ProgramInterface p = () -> {
+			{
+					System.out.println("Display");
+			}
+		};
+		p.display();
+	}
+
+}
